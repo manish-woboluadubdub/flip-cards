@@ -634,7 +634,7 @@ html, body {
 }
 
 .card-emoji {
-  font-size: clamp(1.4rem, 5vw, 2.2rem);
+  font-size: clamp(2rem, 7vw, 3.2rem);
   filter: drop-shadow(0 2px 8px rgba(0,0,0,0.4));
   pointer-events: none;
 }
